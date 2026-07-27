@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration - Electronics Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f0f4f8; text-align: center; margin: 0; padding: 0; }
+        header { background-color: #003366; color: white; padding: 20px; }
+        nav { background-color: #00509e; padding: 15px; }
+        nav a { margin: 0 20px; text-decoration: none; color: white; font-weight: bold; }
+        nav a:hover { color: #ffcc00; }
+        .form-container { background-color: #fff; padding: 30px; width: 500px; margin: 30px auto; border: 1px solid #ccc; border-radius: 8px; text-align: left; box-shadow: 2px 2px 10px #ddd; }
+        input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="date"], select, textarea { width: 95%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; }
+        input[type="submit"], input[type="reset"] { padding: 10px 20px; margin-top: 15px; cursor: pointer; background-color: #003366; color: white; border: none; border-radius: 4px; font-weight: bold; }
+        input[type="submit"]:hover, input[type="reset"]:hover { background-color: #00509e; }
+        .icon { text-align: center; margin-bottom: 20px; }
+        .reg-pic { border-radius: 50%; border: 2px solid #003366; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>New User Registration</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="register.html">Registration</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <div class="form-container">
+        <div class="icon">
+            <!-- Registration Icon Image -->
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=100&q=80" alt="Registration Icon" width="100" height="100" class="reg-pic">
+        </div>
+        <!-- Form using POST method to securely send data -->
+        <form action="#" method="POST">
+            <label><strong>First Name:</strong></label><br>
+            <input type="text" name="first_name" required /><br>
+
+            <label><strong>Last Name:</strong></label><br>
+            <input type="text" name="last_name" required /><br>
+
+            <label><strong>Email ID:</strong></label><br>
+            <input type="email" name="user_email" required /><br>
+
+            <label><strong>Phone Number:</strong></label><br>
+            <input type="tel" name="phone_number" required /><br>
+
+            <label><strong>Date of Birth:</strong></label><br>
+            <input type="date" name="dob" /><br>
+            
+            <label><strong>Create Password:</strong></label><br>
+            <input type="password" name="password" required /><br>
+
+            <label><strong>Gender:</strong></label><br>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other<br><br>
+
+            <label><strong>Favorite Category:</strong></label><br>
+            <select name="category">
+                <option value="computers">Computers</option>
+                <option value="mobiles">Mobiles</option>
+                <option value="audio">Audio</option>
+                <option value="wearables">Wearables</option>
+                <option value="accessories">Accessories</option>
+            </select><br><br>
+
+            <label><strong>Subscribe to Newsletter:</strong></label>
+            <input type="checkbox" name="newsletter" value="yes" checked><br><br>
+
+            <label><strong>Shipping Address:</strong></label><br>
+            <textarea rows="4" cols="40" name="address"></textarea><br>
+
+            <div style="text-align: center;">
+                <input type="submit" value="Register Now" />
+                <input type="reset" value="Reset Form" />
+            </div>
+        </form>
+    </div>
+</body>
+</html>
