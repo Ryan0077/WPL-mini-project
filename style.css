@@ -1,0 +1,198 @@
+/* Global Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* CSS3 Gradients & Text Shadow */
+header, footer {
+    background: linear-gradient(to right, #002244, #00509e);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+}
+
+/* Navigation with CSS3 Transitions & Transforms */
+nav {
+    background-color: #003366;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 110%;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ffcc00;
+    color: #003366;
+    transform: scale(1.1);
+    display: inline-block;
+}
+
+/* CSS3 Box Shadow, Border Radius, and Transforms for Cards */
+.card-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    margin: 40px auto;
+    width: 90%;
+    max-width: 650px;
+    padding: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+/* Form Inputs with Focus States */
+input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="date"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #00509e;
+    box-shadow: 0 0 8px rgba(0, 80, 158, 0.4);
+    outline: none;
+}
+
+/* CSS3 Gradients & Scaling for Buttons */
+input[type="submit"], input[type="reset"] {
+    padding: 12px 25px;
+    margin: 10px 10px;
+    cursor: pointer;
+    background: linear-gradient(to bottom, #00509e, #003366);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+
+/* Table Enhancements */
+table {
+    width: 95%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden; 
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+table, th, td {
+    border: none;
+    border-bottom: 1px solid #ddd;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background: linear-gradient(to right, #003366, #00509e);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+tr:nth-child(even) { background-color: #f8fbfd; }
+
+tr:hover {
+    background-color: #e2f0fb;
+    transition: background-color 0.3s ease;
+}
+
+/* Images & 2D Transforms */
+.product-img {
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.product-img:hover {
+    transform: scale(1.2); 
+}
+
+.profile-pic, .reg-pic {
+    border-radius: 50%;
+    border: 4px solid #00509e;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.icon { text-align: center; margin-bottom: 25px; }
+
+/* Dynamic Lists */
+ol.stock-list {
+    list-style-type: decimal;
+    text-align: left;
+    line-height: 1.8;
+}
+
+ol.stock-list li {
+    color: #003366;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+ol.stock-list li:hover {
+    color: #ffcc00;
+    transform: translateX(5px);
+}
+
+dl.description-list {
+    background: #f8fbfd;
+    padding: 20px;
+    border-left: 5px solid #00509e;
+    border-radius: 0 8px 8px 0;
+    text-align: left;
+}
+
+dt { color: #003366; margin-top: 10px; font-size: 18px;}
+dd { margin-left: 20px; color: #555; }

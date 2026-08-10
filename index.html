@@ -2,34 +2,44 @@
 <html>
 <head>
     <title>Online Electronics Store - Home</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #f0f4f8; text-align: center; margin: 0; padding: 0; }
-        header { background-color: #003366; color: white; padding: 20px; }
-        nav { background-color: #00509e; padding: 15px; }
-        nav a { margin: 0 20px; text-decoration: none; color: white; font-weight: bold; font-size: 110%; }
-        nav a:hover { color: #ffcc00; }
-        .hero { background-color: #ffffff; padding: 40px; margin: 20px auto; width: 80%; border: 1px solid #ccc; border-radius: 8px; box-shadow: 2px 2px 10px #ddd; }
-        img { border-radius: 8px; }
-    </style>
+    <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Welcome to Ryan's Electronics Store</h1>
+        <h1>Ryan's Electronics Store</h1>
     </header>
     
     <nav>
-        <a href="index.html">Home</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="register.html">Registration</a>
-        <a href="login.html">Login</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="register.html">Registration</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
     </nav>
 
-    <div class="hero">
+    <div class="card-container" style="text-align: center;">
         <h2>Your One-Stop Shop for the Latest Gadgets</h2>
-        <!-- Image using URL reference -->
-        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=80" alt="Electronics Banner" width="800" height="400">
-        <p><strong>Explore our wide range of laptops, smartphones, wearables, and accessories.</strong></p>
-        <p>Please register or log in to start adding items to your cart!</p>
+        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=80" alt="Electronics Banner" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); margin: 20px 0;">
+        
+        <h3>Popular Categories in Stock:</h3>
+        <ol class="stock-list">
+            <li>Premium Laptops & Workstations</li>
+            <li>Latest 5G Smartphones</li>
+            <li>Noise-Cancelling Audio Equipment</li>
+        </ol>
+
+        <h3>Store Guarantees</h3>
+        <dl class="description-list">
+            <dt><strong>Fast Shipping</strong></dt>
+            <dd>All orders process within 24 hours.</dd>
+            <dt><strong>Secure Checkout</strong></dt>
+            <dd>Your payment information is encrypted and completely safe.</dd>
+        </dl>
     </div>
+
+    <footer>
+        <p>&copy; 2026 Ryan's Electronics Store. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>

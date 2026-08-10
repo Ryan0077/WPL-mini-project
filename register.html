@@ -2,19 +2,7 @@
 <html>
 <head>
     <title>Registration - Electronics Store</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #f0f4f8; text-align: center; margin: 0; padding: 0; }
-        header { background-color: #003366; color: white; padding: 20px; }
-        nav { background-color: #00509e; padding: 15px; }
-        nav a { margin: 0 20px; text-decoration: none; color: white; font-weight: bold; }
-        nav a:hover { color: #ffcc00; }
-        .form-container { background-color: #fff; padding: 30px; width: 500px; margin: 30px auto; border: 1px solid #ccc; border-radius: 8px; text-align: left; box-shadow: 2px 2px 10px #ddd; }
-        input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="date"], select, textarea { width: 95%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; }
-        input[type="submit"], input[type="reset"] { padding: 10px 20px; margin-top: 15px; cursor: pointer; background-color: #003366; color: white; border: none; border-radius: 4px; font-weight: bold; }
-        input[type="submit"]:hover, input[type="reset"]:hover { background-color: #00509e; }
-        .icon { text-align: center; margin-bottom: 20px; }
-        .reg-pic { border-radius: 50%; border: 2px solid #003366; object-fit: cover; }
-    </style>
+    <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
     <header>
@@ -22,62 +10,70 @@
     </header>
     
     <nav>
-        <a href="index.html">Home</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="register.html">Registration</a>
-        <a href="login.html">Login</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="register.html">Registration</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
     </nav>
 
-    <div class="form-container">
+    <div class="card-container">
         <div class="icon">
-            <!-- Registration Icon Image -->
             <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=100&q=80" alt="Registration Icon" width="100" height="100" class="reg-pic">
         </div>
-        <!-- Form using POST method to securely send data -->
         <form action="#" method="POST">
-            <label><strong>First Name:</strong></label><br>
-            <input type="text" name="first_name" required /><br>
+            <label><strong>First Name:</strong></label>
+            <input type="text" name="first_name" placeholder="John" required />
 
-            <label><strong>Last Name:</strong></label><br>
-            <input type="text" name="last_name" required /><br>
+            <label><strong>Last Name:</strong></label>
+            <input type="text" name="last_name" placeholder="Doe" required />
 
-            <label><strong>Email ID:</strong></label><br>
-            <input type="email" name="user_email" required /><br>
+            <label><strong>Email ID:</strong></label>
+            <input type="email" name="user_email" placeholder="johndoe@email.com" required />
 
-            <label><strong>Phone Number:</strong></label><br>
-            <input type="tel" name="phone_number" required /><br>
+            <label><strong>Phone Number:</strong></label>
+            <input type="tel" name="phone_number" placeholder="e.g. 123-456-7890" required />
 
-            <label><strong>Date of Birth:</strong></label><br>
-            <input type="date" name="dob" /><br>
+            <label><strong>Date of Birth:</strong></label>
+            <input type="date" name="dob" />
             
-            <label><strong>Create Password:</strong></label><br>
-            <input type="password" name="password" required /><br>
+            <label><strong>Create Password:</strong></label>
+            <input type="password" name="password" placeholder="Create a strong password" required />
 
-            <label><strong>Gender:</strong></label><br>
-            <input type="radio" name="gender" value="male"> Male
-            <input type="radio" name="gender" value="female"> Female
-            <input type="radio" name="gender" value="other"> Other<br><br>
+            <label style="display:block; margin-top: 10px;"><strong>Gender:</strong></label>
+            <div style="margin-bottom: 20px; padding: 10px 0;">
+                <input type="radio" name="gender" value="male" style="width:auto; margin:0 5px;"> Male
+                <input type="radio" name="gender" value="female" style="width:auto; margin:0 5px 0 15px;"> Female
+                <input type="radio" name="gender" value="other" style="width:auto; margin:0 5px 0 15px;"> Other
+            </div>
 
-            <label><strong>Favorite Category:</strong></label><br>
+            <label><strong>Favorite Category:</strong></label>
             <select name="category">
                 <option value="computers">Computers</option>
                 <option value="mobiles">Mobiles</option>
                 <option value="audio">Audio</option>
                 <option value="wearables">Wearables</option>
                 <option value="accessories">Accessories</option>
-            </select><br><br>
+            </select>
 
-            <label><strong>Subscribe to Newsletter:</strong></label>
-            <input type="checkbox" name="newsletter" value="yes" checked><br><br>
+            <div style="margin: 20px 0;">
+                <input type="checkbox" name="newsletter" value="yes" checked style="width:auto; transform: scale(1.2); margin-right: 10px;">
+                <label><strong>Subscribe to our weekly Newsletter</strong></label>
+            </div>
 
-            <label><strong>Shipping Address:</strong></label><br>
-            <textarea rows="4" cols="40" name="address"></textarea><br>
+            <label><strong>Shipping Address:</strong></label>
+            <textarea rows="4" cols="40" name="address" placeholder="Enter your full shipping address"></textarea>
 
-            <div style="text-align: center;">
+            <div style="text-align: center; margin-top: 20px;">
                 <input type="submit" value="Register Now" />
                 <input type="reset" value="Reset Form" />
             </div>
         </form>
     </div>
+
+    <footer>
+        <p>&copy; 2026 Ryan's Electronics Store. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>

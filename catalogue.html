@@ -2,19 +2,7 @@
 <html>
 <head>
     <title>Catalogue - Electronics Store</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #f0f4f8; text-align: center; margin: 0; padding: 0; }
-        header { background-color: #003366; color: white; padding: 20px; }
-        nav { background-color: #00509e; padding: 15px; }
-        nav a { margin: 0 20px; text-decoration: none; color: white; font-weight: bold; }
-        nav a:hover { color: #ffcc00; }
-        table { width: 90%; margin: 30px auto; border-collapse: collapse; background-color: #fff; box-shadow: 2px 2px 10px #ddd; }
-        table, th, td { border: 1px solid #ccc; }
-        th, td { padding: 12px; text-align: center; vertical-align: middle; }
-        th { background-color: #003366; color: white; }
-        tr:nth-child(even) { background-color: #f9f9f9; }
-        .product-img { border-radius: 5px; object-fit: cover; }
-    </style>
+    <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
     <header>
@@ -22,14 +10,15 @@
     </header>
 
     <nav>
-        <a href="index.html">Home</a>
-        <a href="catalogue.html">Catalogue</a>
-        <a href="register.html">Registration</a>
-        <a href="login.html">Login</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="register.html">Registration</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
     </nav>
 
     <table>
-        <caption><strong>Available Electronic Devices (50 Items)</strong></caption>
         <tr>
             <th>Image</th>
             <th>Product ID</th>
@@ -47,13 +36,17 @@
         <tr><td><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=80&q=80" alt="Laptop" width="80" height="60" class="product-img"></td><td>EL-105</td><td>Titan Workstation</td><td>Computers</td><td>₹200,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=80&q=80" alt="Laptop" width="80" height="60" class="product-img"></td><td>EL-106</td><td>Zenith Ultra</td><td>Computers</td><td>₹88,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=80&q=80" alt="Laptop" width="80" height="60" class="product-img"></td><td>EL-107</td><td>Horizon Chrome</td><td>Computers</td><td>₹36,000</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1531297172867-4d0092c63eb3?w=80&q=80" alt="Laptop" width="80" height="60" class="product-img"></td><td>EL-108</td><td>Eclipse Book</td><td>Computers</td><td>₹71,200</td><td>Out of Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1588702547923-70659f635467?w=80&q=80" alt="Laptop" width="80" height="60" class="product-img"></td><td>EL-109</td><td>Nova Flex 14</td><td>Computers</td><td>₹52,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=80&q=80" alt="Laptop" width="80" height="60" class="product-img"></td><td>EL-110</td><td>Stratos Elite</td><td>Computers</td><td>₹144,000</td><td>In Stock</td></tr>
 
         <!-- Smartphones (11-20) -->
         <tr><td><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-201</td><td>Galaxy S-Phone</td><td>Mobiles</td><td>₹68,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-202</td><td>iMax Pro</td><td>Mobiles</td><td>₹88,000</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1575311373937-040b8e1fd5b0?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-203</td><td>Pixel Plus</td><td>Mobiles</td><td>₹60,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-204</td><td>Oxygen OS-1</td><td>Mobiles</td><td>₹48,000</td><td>Out of Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-205</td><td>Swift Mobile X</td><td>Mobiles</td><td>₹40,000</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1605236453806-6ff3685e226e?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-206</td><td>Neo Flip</td><td>Mobiles</td><td>₹79,920</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-207</td><td>Titan Fold</td><td>Mobiles</td><td>₹144,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-208</td><td>Aura Note</td><td>Mobiles</td><td>₹68,000</td><td>Out of Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=80&q=80" alt="Phone" width="80" height="60" class="product-img"></td><td>EL-209</td><td>Echo Lite</td><td>Mobiles</td><td>₹28,000</td><td>In Stock</td></tr>
@@ -64,7 +57,9 @@
         <tr><td><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-302</td><td>Studio Bass Headphones</td><td>Audio</td><td>₹14,400</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-303</td><td>AeroBuds Wireless</td><td>Audio</td><td>₹9,600</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-304</td><td>Sonic Wave Speaker</td><td>Audio</td><td>₹6,800</td><td>Out of Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1572569533923-a53ec592ff37?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-305</td><td>Echo Pods</td><td>Audio</td><td>₹12,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-306</td><td>Titan Over-Ear</td><td>Audio</td><td>₹24,000</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1592840062772-74768d660fc2?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-307</td><td>Zenith Earbuds</td><td>Audio</td><td>₹7,920</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-308</td><td>Pulse Wireless Soundbar</td><td>Audio</td><td>₹17,600</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-309</td><td>Horizon Mini Speaker</td><td>Audio</td><td>₹3,200</td><td>Out of Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1577174881658-0f30ed549adc?w=80&q=80" alt="Audio" width="80" height="60" class="product-img"></td><td>EL-310</td><td>Clarity Max Headset</td><td>Audio</td><td>₹10,400</td><td>In Stock</td></tr>
@@ -75,16 +70,27 @@
         <tr><td><img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-403</td><td>Aero Tracker</td><td>Wearables</td><td>₹4,800</td><td>Out of Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-404</td><td>Zenith Time Smartwatch</td><td>Wearables</td><td>₹14,400</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-405</td><td>Pulse Watch</td><td>Wearables</td><td>₹16,800</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1551816230-ef5ce9d0733d?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-406</td><td>Echo Fit V2</td><td>Wearables</td><td>₹7,920</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-407</td><td>Nova Watch 5</td><td>Wearables</td><td>₹22,400</td><td>Out of Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1617043786394-f977fa12edb6?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-408</td><td>Horizon Active</td><td>Wearables</td><td>₹10,400</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-409</td><td>Stratos Run Tracker</td><td>Wearables</td><td>₹6,000</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=80&q=80" alt="Watch" width="80" height="60" class="product-img"></td><td>EL-410</td><td>Quantum Timepiece</td><td>Wearables</td><td>₹32,000</td><td>In Stock</td></tr>
 
         <!-- Accessories (41-50) -->
         <tr><td><img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-501</td><td>10000mAh Power Bank</td><td>Accessories</td><td>₹2,400</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1583627253386-db9368d1847c?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-502</td><td>Wireless Charger Pad</td><td>Accessories</td><td>₹2,000</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1616422285623-14dbf5bb6d0c?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-503</td><td>USB-C Hub Multiport</td><td>Accessories</td><td>₹3,600</td><td>Out of Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-504</td><td>Mechanical Keyboard</td><td>Accessories</td><td>₹7,200</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-505</td><td>Ergonomic Mouse</td><td>Accessories</td><td>₹2,800</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1599839619722-39751411ea63?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-506</td><td>4K Web Camera</td><td>Accessories</td><td>₹5,600</td><td>In Stock</td></tr>
         <tr><td><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-507</td><td>Bluetooth Speaker Stand</td><td>Accessories</td><td>₹4,400</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1563297316-29a5fc663840?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-508</td><td>2TB External HDD</td><td>Accessories</td><td>₹6,800</td><td>In Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1597847775529-6cb8675107d3?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-509</td><td>128GB Flash Drive</td><td>Accessories</td><td>₹1,600</td><td>Out of Stock</td></tr>
+        <tr><td><img src="https://images.unsplash.com/photo-1620023471017-f2df037eb931?w=80&q=80" alt="Accessory" width="80" height="60" class="product-img"></td><td>EL-510</td><td>Laptop Cooling Pad</td><td>Accessories</td><td>₹2,240</td><td>In Stock</td></tr>
     </table>
+
+    <footer>
+        <p>&copy; 2026 Ryan's Electronics Store. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>
